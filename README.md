@@ -1,0 +1,189 @@
+<div align="center">
+
+# Mohamed Mehdi Zitouni — My Apps
+
+Desktop, mobile and web applications I designed and built.<br>
+The source code is private — this page shows what each app does and where to get it.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohamedmehdi--zitouni.netlify.app-0b7285?style=for-the-badge)](https://mohamedmehdi-zitouni.netlify.app)
+[![Profile](https://img.shields.io/badge/GitHub-mi2odev-24292f?style=for-the-badge&logo=github)](https://github.com/mi2odev)
+
+</div>
+
+---
+
+## Contents
+
+| App | Type | Status |
+|---|---|---|
+| [Gym App](#-gym-app) | Windows desktop | ⬇️ **Download available** |
+| [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | Info only |
+| [Creche Manager](#-creche-manager) | Windows desktop | Info only |
+| [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
+| [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
+| [Weighpoint](#-weighpoint) | Mobile (Expo) | Info only |
+| [Subscription Watch](#-subscription-watch) | Mobile (Expo) | Info only |
+| [E-Card](#-e-card) | Mobile game (Expo) | Info only |
+| [Imposter](#-imposter) | Mobile party game (Expo) | Info only |
+| [Portfolio](#-portfolio) | Web | 🌐 Live |
+| [The Last Signal](#-the-last-signal) | Web | Info only |
+| [One Piece Personality Test](#-one-piece-personality-test) | Web | Info only |
+| [JoJo Personality Quiz](#-jojo-personality-quiz) | Web | Info only |
+| [Hotel Booking](#-hotel-booking) | Web | Info only |
+| [Student Management System](#-student-management-system) | Web | Info only |
+
+Want a demo, a build for your business, or a custom version? [Contact me](#-contact).
+
+---
+
+## 🖥️ Desktop apps (Windows)
+
+### 🏋️ Gym App
+
+Offline gym management software for Windows 10/11. White-label: every screen and printed document shows the gym's own name and logo. French by default, plus Arabic (full right-to-left) and English, switchable without restarting.
+
+**[⬇️ Download Gym App for Windows (latest)](https://github.com/mi2odev/my-apps/releases/latest)**
+
+- **Members** — profiles with photo (webcam or file), cards, emergency contact, medical notes, documents, measurements, training programs, Excel import/export
+- **Subscriptions** — monthly or day-based plans, session packs, day passes, time slots, women-only slots, freezes, transfers, promo codes, discounts
+- **Check-in at the desk (F2)** — barcode / QR / RFID-NFC tag scan, green / orange / red result in under 100 ms, anti-passback, kiosk PIN
+- **Payments & cash register** — receipts, partial payments and debts, Z report, cash drawer
+- **Classes, coaches & personal training**, coach pay
+- **Shop / POS** with barcode and stock alerts, expenses, equipment and maintenance
+- **WhatsApp reminders** and reports
+
+**Stack:** C# · .NET 10 · WPF · SQLite · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Install it and try it in evaluation mode; a license key unlocks the full version — contact me to get one.
+
+---
+
+### 🎮 mi2o Gaming Center
+
+Management & point-of-sale app for a gaming café: PS4, PS5, PCs, Xbox, Switch, simulators or any station the admin adds.
+
+- Timed sessions per station, product sales, bills and payments
+- History, reports and backups
+- Runs fully offline on one laptop — no internet or server needed
+
+**Stack:** C# · .NET 10 · WPF · MVVM · Entity Framework Core · SQLite
+
+---
+
+### 🧸 Creche Manager
+
+Windows app for running a crèche (daycare / nursery).
+
+- Children, parents and enrolment
+- Daily attendance
+- Monthly fees, payments, staff and expenses
+- Fully offline on a single PC — all data in one local file
+
+**Stack:** C# · .NET · SQLite
+
+---
+
+### 📚 Centre de soutien
+
+Desktop app for the owner of a private tutoring center (French interface, DZD currency).
+
+- Students, groups and teachers
+- Payments and follow-up
+- Runs locally on the school PC — no server, no cloud
+
+**Stack:** C# · .NET
+
+---
+
+## 🌍 Platforms
+
+### 🚦 SIARA — Road-safety platform
+
+Helps drivers, police and administrators work from the same live picture of road danger.
+
+- Citizens report accidents with photos; reports are validated, with ML spam detection
+- Danger-zone heatmaps and machine-learning risk scoring
+- Police module: officers verify and handle incidents in their work zone
+- Web app, mobile app and Node.js API
+
+**Stack:** React · React Native · Node.js · Python ML models
+
+---
+
+## 📱 Mobile apps
+
+### ⚖️ Weighpoint
+
+Weight-loss tracker: daily weigh-ins, habits, progress charts (trend line, loss bars, heat map), projections, milestones and backups. Everything stays on the phone.
+
+**Stack:** React Native · Expo · TypeScript
+
+### 💳 Subscription Watch
+
+Local-first app that tracks your subscriptions and free trials and reminds you before each charge — so you never pay for something you forgot.
+
+**Stack:** React Native · Expo · TypeScript
+
+### 🃏 E-Card
+
+Two-player bluffing card game. Play pass & play on one phone, or on two phones over Wi-Fi.
+
+**Stack:** React Native · Expo · TypeScript · Reanimated
+
+### 🕵️ Imposter
+
+Offline pass-the-phone party word game: one player is the imposter — can the others find them?
+
+**Stack:** React Native · Expo
+
+---
+
+## 🌐 Web apps
+
+### 💼 Portfolio
+
+Eight fully-designed portfolio directions in one app, with a live version switcher and FR / EN / AR (RTL) language toggle.
+
+**[🌐 Open the live site](https://mohamedmehdi-zitouni.netlify.app)**
+
+**Stack:** React · TypeScript · Vite · Tailwind CSS
+
+### 🛰️ The Last Signal
+
+Interactive sci-fi story site with a canvas starfield and a 3D globe.
+
+**Stack:** React · Vite · Canvas
+
+### 🏴‍☠️ One Piece Personality Test
+
+Sail the Grand Line and find out which One Piece character you are: animated ocean scenes, a map of your journey and a shareable wanted-poster result.
+
+**Stack:** React · TypeScript · Tailwind CSS
+
+### ⭐ JoJo Personality Quiz
+
+Find your Stand: animated manga effects, a radar chart of your traits and a shareable result card.
+
+**Stack:** React · Vite · Tailwind CSS
+
+### 🏨 Hotel Booking
+
+Multilingual hotel booking app (English, French, Arabic with RTL): dark mode, sign-in, hotel browsing, booking management and PDF reservations.
+
+**Stack:** React · Tailwind CSS
+
+### 🎓 Student Management System
+
+Register students, manage specialities and rank each student's choices. Works without a backend.
+
+**Stack:** React · Material UI · Tailwind CSS
+
+---
+
+## 📬 Contact
+
+Interested in one of these apps, a demo, or a custom build?
+
+- GitHub: [@mi2odev](https://github.com/mi2odev)
+- Portfolio: [mohamedmehdi-zitouni.netlify.app](https://mohamedmehdi-zitouni.netlify.app)
+
+<sub>© Mohamed Mehdi Zitouni. All rights reserved. The applications and their source code are proprietary.</sub>
