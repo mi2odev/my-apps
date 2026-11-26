@@ -16,18 +16,18 @@ The source code is private — this page shows what each app does and where to g
 
 | App | Type | Status |
 |---|---|---|
-| [Gym App](#-gym-app) | Windows desktop | ⬇️ **Download available** |
+| [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
 | [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
 | [Creche Manager](#-creche-manager) | Windows desktop | Info only |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
-| [Weighpoint](#-weighpoint) | Mobile (Expo) | Info only |
+| [Weighpoint](#%EF%B8%8F-weighpoint) | Mobile (Expo) | Info only |
 | [Subscription Watch](#-subscription-watch) | Mobile (Expo) | Info only |
 | [E-Card](#-e-card) | Mobile game (Expo) | Info only |
-| [Imposter](#-imposter) | Mobile party game (Expo) | Info only |
+| [Imposter](#%EF%B8%8F-imposter) | Mobile party game (Expo) | Info only |
 | [Portfolio](#-portfolio) | Web | 🌐 Live |
-| [The Last Signal](#-the-last-signal) | Web | Info only |
-| [One Piece Personality Test](#-one-piece-personality-test) | Web | Info only |
+| [The Last Signal](#%EF%B8%8F-the-last-signal) | Web | Info only |
+| [One Piece Personality Test](#%E2%80%8D%EF%B8%8F-one-piece-personality-test) | Web | Info only |
 | [JoJo Personality Quiz](#-jojo-personality-quiz) | Web | Info only |
 | [Hotel Booking](#-hotel-booking) | Web | Info only |
 | [Student Management System](#-student-management-system) | Web | Info only |
