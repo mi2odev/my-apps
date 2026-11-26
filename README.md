@@ -17,7 +17,7 @@ The source code is private — this page shows what each app does and where to g
 | App | Type | Status |
 |---|---|---|
 | [Gym App](#-gym-app) | Windows desktop | ⬇️ **Download available** |
-| [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | Info only |
+| [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
 | [Creche Manager](#-creche-manager) | Windows desktop | Info only |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
@@ -42,7 +42,7 @@ Want a demo, a build for your business, or a custom version? [Contact me](#-cont
 
 Offline gym management software for Windows 10/11. White-label: every screen and printed document shows the gym's own name and logo. French by default, plus Arabic (full right-to-left) and English, switchable without restarting.
 
-**[⬇️ Download Gym App for Windows (latest)](https://github.com/mi2odev/my-apps/releases/latest)**
+**[⬇️ Download Gym App for Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2)**
 
 - **Members** — profiles with photo (webcam or file), cards, emergency contact, medical notes, documents, measurements, training programs, Excel import/export
 - **Subscriptions** — monthly or day-based plans, session packs, day passes, time slots, women-only slots, freezes, transfers, promo codes, discounts
@@ -59,13 +59,18 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 ### 🎮 mi2o Gaming Center
 
-Management & point-of-sale app for a gaming café: PS4, PS5, PCs, Xbox, Switch, simulators or any station the admin adds.
+Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, racing simulators, VR, arcade, baby-foot or any station the admin adds. French, Arabic and English.
 
-- Timed sessions per station, product sales, bills and payments
-- History, reports and backups
+**[⬇️ Download mi2o Gaming Center for Windows](https://github.com/mi2odev/my-apps/releases/tag/gaming-v1.0.0)**
+
+- **Ready in minutes** — pick stations and products from photos (Coca-Cola, Hamoud Boualem, Ifri, Izem, Rouiba, Mahboul…): one click and they are set up
+- **Timed sessions** — free time, fixed duration or budget, pauses, price by number of controllers, reservations
+- **Counter sales (F2)** — stock, split payments, discounts, pay-later credit
+- **Expenses, net profit and reports**, receipts with the café's name, automatic backups
 - Runs fully offline on one laptop — no internet or server needed
 
 **Stack:** C# · .NET 10 · WPF · MVVM · Entity Framework Core · SQLite
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
 
 ---
 
