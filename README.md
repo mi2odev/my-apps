@@ -18,7 +18,7 @@ The source code is private — this page shows what each app does and where to g
 |---|---|---|
 | [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
 | [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
-| [Creche Manager](#-creche-manager) | Windows desktop | Info only |
+| [Creche Manager](#-creche-manager) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Mobile (Expo) | Info only |
@@ -76,14 +76,19 @@ Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, 
 
 ### 🧸 Creche Manager
 
-Windows app for running a crèche (daycare / nursery).
+Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
-- Children, parents and enrolment
-- Daily attendance
-- Monthly fees, payments, staff and expenses
-- Fully offline on a single PC — all data in one local file
+**[⬇️ Download Creche Manager for Windows](https://github.com/mi2odev/my-apps/releases/tag/creche-v1.0.0)**
 
-**Stack:** C# · .NET · SQLite
+- **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
+- **Children & families** — enrolment, parents, groups
+- **Daily attendance** and a daily log, from the dashboard in one click
+- **Monthly fees, invoices and payments** with receipts, plus staff and expenses
+- **Fast to use** — Ctrl+K search for any child, receipt or task, light and dark themes, lock screen for a shared reception PC
+- **Automatic backups**; runs fully offline on one PC — no internet or server needed
+
+**Stack:** C# · .NET 10 · WPF · MVVM · SQLite · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial; a license key unlocks the full version — contact me to get one.
 
 ---
 
