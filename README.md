@@ -18,7 +18,8 @@ The source code is private — this page shows what each app does and where to g
 |---|---|---|
 | [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
 | [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
-| [Creche Manager](#-creche-manager) | Windows desktop | ⬇️ **Download available** |
+| [Librairie App](#-librairie-app) | Windows desktop | 🛒 **Available — contact me** |
+| [Creche Manager](#-creche-manager) | Windows desktop | 🔜 Coming soon |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Mobile (Expo) | Info only |
@@ -78,7 +79,7 @@ Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, 
 
 Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
-**[⬇️ Download Creche Manager for Windows](https://github.com/mi2odev/my-apps/releases/tag/creche-v1.0.0)**
+> 🔜 **Coming soon** — the download will be published here. Contact me if you are interested.
 
 - **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
 - **Children & families** — enrolment, parents, groups
@@ -88,7 +89,27 @@ Management app for a crèche (daycare / nursery): children, families, attendance
 - **Automatic backups**; runs fully offline on one PC — no internet or server needed
 
 **Stack:** C# · .NET 10 · WPF · MVVM · SQLite · Windows installer
-**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial; a license key unlocks the full version — contact me to get one.
+**Requirements:** Windows 10 or 11 (64-bit).
+
+---
+
+### 📚 Librairie App
+
+Point-of-sale and back-office software for bookshops and stationery shops in Algeria. Works fully offline. French, Arabic (full right-to-left) and English.
+
+> 🛒 **Available now** — contact me for a demo and a copy. The public download is coming soon.
+
+- **Fast checkout** — barcode scanner or webcam, 80/58 mm receipts, cash drawer, customer display, mixed payments, parked tickets
+- **Products & stock** — purchases, suppliers, inventory, labels
+- **Customers** — credit (« crédit »), loyalty, vouchers (avoirs), quotes, invoices, delivery notes, credit notes
+- **Back-to-school season** — school lists, preparation board, list orders
+- **Services** — photocopies, printing, binding with price tiers, plus mobile top-up tracking
+- **Reports** with Excel export, expenses, WhatsApp messages
+- **Roles** (Admin / Vendeur / Magasinier), admin PIN, activity log, encrypted automatic backups
+- **Private** — nothing ever leaves the PC: no cloud, no telemetry
+
+**Stack:** C# · .NET 10 · WPF · SQLite · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial; **Essentiel** and **Pro** editions — a license key unlocks the full version.
 
 ---
 
