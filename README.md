@@ -46,6 +46,9 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 **[⬇️ Download Gym App for Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2)**
 
+<a href="videos/gym-app-ad.mp4"><img src="videos/gym-app-ad.jpg" width="240" alt="Gym App ad" /></a><br>
+<sub>▶ <a href="videos/gym-app-ad.mp4">Watch the 42-second ad</a></sub>
+
 - **Members** — profiles with photo (webcam or file), cards, emergency contact, medical notes, documents, measurements, training programs, Excel import/export
 - **Subscriptions** — monthly or day-based plans, session packs, day passes, time slots, women-only slots, freezes, transfers, promo codes, discounts
 - **Check-in at the desk (F2)** — barcode / QR / RFID-NFC tag scan, green / orange / red result in under 100 ms, anti-passback, kiosk PIN
@@ -120,6 +123,9 @@ Software for public-writer and administrative-services offices: prepare official
 
 **[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.0)**
 
+<a href="videos/wathaiq-ad.mp4"><img src="videos/wathaiq-ad.jpg" width="240" alt="Wathaiq ad" /></a><br>
+<sub>▶ <a href="videos/wathaiq-ad.mp4">Watch the 40-second ad</a></sub>
+
 - **Ready-made documents** — written requests, sworn statements (تصريح شرفي), certificates, resignation and cover letters and more
 - **Bilingual phrases** — one choice fills both the Arabic and the French text, with the right form of address
 - **Clients** — each client's file with all their documents; duplicates detected and merged
@@ -149,6 +155,9 @@ Desktop app for the owner of a private tutoring center (French interface, DZD cu
 ### 🚦 SIARA — Road-safety platform
 
 Helps drivers, police and administrators work from the same live picture of road danger.
+
+<a href="videos/siara-ad.mp4"><img src="videos/siara-ad.jpg" width="480" alt="SIARA ad" /></a><br>
+<sub>▶ <a href="videos/siara-ad.mp4">Watch the 42-second ad</a></sub>
 
 - Citizens report accidents with photos; reports are validated, with ML spam detection
 - Danger-zone heatmaps and machine-learning risk scoring
