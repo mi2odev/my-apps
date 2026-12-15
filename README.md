@@ -18,7 +18,7 @@ The source code is private — this page shows what each app does and where to g
 |---|---|---|
 | [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
 | [Checkpoint](#-checkpoint) | Windows desktop | ⬇️ **Download available** |
-| [Librairie App](#-librairie-app) | Windows desktop | ⬇️ **Download available** |
+| [Alif](#-alif) | Windows desktop | ⬇️ **Download available** |
 | [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
@@ -99,11 +99,11 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 ---
 
-### 📚 Librairie App
+### 📚 Alif
 
-Point-of-sale and back-office software for bookshops and stationery shops in Algeria. Works fully offline. French, Arabic (full right-to-left) and English.
+*Formerly Librairie App.* Point-of-sale and back-office software for bookshops and stationery shops in Algeria. Works fully offline. French, Arabic (full right-to-left) and English.
 
-**[⬇️ Download Librairie App for Windows](https://github.com/mi2odev/my-apps/releases/tag/librairie-v1.0.0)**
+**[⬇️ Download Alif for Windows](https://github.com/mi2odev/my-apps/releases/tag/alif-v1.1.0)**
 
 - **Fast checkout** — barcode scanner or webcam, 80/58 mm receipts, cash drawer, customer display, mixed payments, parked tickets
 - **Products & stock** — purchases, suppliers, inventory, labels
