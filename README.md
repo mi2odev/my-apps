@@ -18,8 +18,9 @@ The source code is private — this page shows what each app does and where to g
 |---|---|---|
 | [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
 | [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
-| [Librairie App](#-librairie-app) | Windows desktop | 🛒 **Available — contact me** |
-| [Creche Manager](#-creche-manager) | Windows desktop | 🔜 Coming soon |
+| [Librairie App](#-librairie-app) | Windows desktop | ⬇️ **Download available** |
+| [Creche Manager](#-creche-manager) | Windows desktop | ⬇️ **Download available** |
+| [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Mobile (Expo) | Info only |
@@ -79,7 +80,7 @@ Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, 
 
 Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
-> 🔜 **Coming soon** — the download will be published here. Contact me if you are interested.
+**[⬇️ Download Creche Manager for Windows](https://github.com/mi2odev/my-apps/releases/tag/creche-v1.0.0)**
 
 - **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
 - **Children & families** — enrolment, parents, groups
@@ -89,7 +90,7 @@ Management app for a crèche (daycare / nursery): children, families, attendance
 - **Automatic backups**; runs fully offline on one PC — no internet or server needed
 
 **Stack:** C# · .NET 10 · WPF · MVVM · SQLite · Windows installer
-**Requirements:** Windows 10 or 11 (64-bit).
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
 
 ---
 
@@ -97,7 +98,7 @@ Management app for a crèche (daycare / nursery): children, families, attendance
 
 Point-of-sale and back-office software for bookshops and stationery shops in Algeria. Works fully offline. French, Arabic (full right-to-left) and English.
 
-> 🛒 **Available now** — contact me for a demo and a copy. The public download is coming soon.
+**[⬇️ Download Librairie App for Windows](https://github.com/mi2odev/my-apps/releases/tag/librairie-v1.0.0)**
 
 - **Fast checkout** — barcode scanner or webcam, 80/58 mm receipts, cash drawer, customer display, mixed payments, parked tickets
 - **Products & stock** — purchases, suppliers, inventory, labels
@@ -109,7 +110,25 @@ Point-of-sale and back-office software for bookshops and stationery shops in Alg
 - **Private** — nothing ever leaves the PC: no cloud, no telemetry
 
 **Stack:** C# · .NET 10 · WPF · SQLite · Windows installer
-**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial; **Essentiel** and **Pro** editions — a license key unlocks the full version.
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial; **Essentiel** and **Pro** editions — a license key unlocks the full version — contact me to get one.
+
+---
+
+### 📄 Wathaiq — تسيير الوثائق الإدارية
+
+Software for public-writer and administrative-services offices: prepare official letters, requests and sworn statements in Arabic and French, and keep track of clients and income. Arabic interface.
+
+**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.0)**
+
+- **Ready-made documents** — written requests, sworn statements (تصريح شرفي), certificates, resignation and cover letters and more
+- **Bilingual phrases** — one choice fills both the Arabic and the French text, with the right form of address
+- **Clients** — each client's file with all their documents; duplicates detected and merged
+- **Income** counted for every service
+- **Two PCs, one office** — computers on the same Wi-Fi sync automatically, and keep working offline
+- Backup and restore
+
+**Stack:** C# · .NET (Native AOT) · HTML/CSS/JS interface
+**Requirements:** Windows 10 or 11 (64-bit). One license key per PC — send the PC code shown at first start to get yours.
 
 ---
 
