@@ -157,7 +157,7 @@ Desktop app for the owner of a private tutoring center (French interface, DZD cu
 Helps drivers, police and administrators work from the same live picture of road danger.
 
 <a href="https://mi2odev.github.io/my-apps/videos/siara-ad.mp4"><img src="videos/siara-ad.jpg" width="480" alt="SIARA ad" /></a><br>
-<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/siara-ad.mp4">Watch the 42-second ad</a></sub>
+<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/siara-ad.mp4">Watch the 45-second ad</a></sub>
 
 - Citizens report accidents with photos; reports are validated, with ML spam detection
 - Danger-zone heatmaps and machine-learning risk scoring
