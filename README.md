@@ -23,10 +23,10 @@ The source code is private — this page shows what each app does and where to g
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
-| [Weighpoint](#%EF%B8%8F-weighpoint) | Mobile (Expo) | Info only |
-| [Subscription Watch](#-subscription-watch) | Mobile (Expo) | Info only |
-| [E-Card](#-e-card) | Mobile game (Expo) | Info only |
-| [Imposter](#%EF%B8%8F-imposter) | Mobile party game (Expo) | Info only |
+| [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
+| [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
+| [E-Card](#-e-card) | Android game | ⬇️ **Download available** |
+| [Imposter](#%EF%B8%8F-imposter) | Android party game | ⬇️ **Download available** |
 | [Portfolio](#-portfolio) | Web | 🌐 Live |
 | [The Last Signal](#%EF%B8%8F-the-last-signal) | Web | Info only |
 | [One Piece Personality Test](#%E2%80%8D%EF%B8%8F-one-piece-personality-test) | Web | Info only |
@@ -165,11 +165,15 @@ Helps drivers, police and administrators work from the same live picture of road
 
 Weight-loss tracker: daily weigh-ins, habits, progress charts (trend line, loss bars, heat map), projections, milestones and backups. Everything stays on the phone.
 
+**[⬇️ Download Weighpoint for Android](https://github.com/mi2odev/weighpoint-download)**
+
 **Stack:** React Native · Expo · TypeScript
 
 ### 💳 Subscription Watch
 
 Local-first app that tracks your subscriptions and free trials and reminds you before each charge — so you never pay for something you forgot.
+
+**[⬇️ Download Subscription Watch for Android](https://github.com/mi2odev/subscription-watch-download)**
 
 **Stack:** React Native · Expo · TypeScript
 
@@ -177,11 +181,15 @@ Local-first app that tracks your subscriptions and free trials and reminds you b
 
 Two-player bluffing card game. Play pass & play on one phone, or on two phones over Wi-Fi.
 
+**[⬇️ Download E-Card for Android](https://github.com/mi2odev/e-card-download)**
+
 **Stack:** React Native · Expo · TypeScript · Reanimated
 
 ### 🕵️ Imposter
 
-Offline pass-the-phone party word game: one player is the imposter — can the others find them?
+Offline pass-the-phone party word game: one player is the imposter — can the others find them? 3 to 10 players, in English, French and Arabic.
+
+**[⬇️ Download Imposter for Android](https://github.com/mi2odev/imposter-download)**
 
 **Stack:** React Native · Expo
 
