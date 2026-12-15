@@ -83,6 +83,8 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 ### 🧸 Ourson
 
+<img src="images/ourson-logo.png" width="96" alt="Ourson logo" />
+
 *Formerly Creche Manager.* Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
 **[⬇️ Download Ourson for Windows](https://github.com/mi2odev/my-apps/releases/tag/ourson-v1.1.0)**
@@ -100,6 +102,8 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 ---
 
 ### 📚 Alif
+
+<img src="images/alif-logo.png" width="96" alt="Alif logo" />
 
 *Formerly Librairie App.* Point-of-sale and back-office software for bookshops and stationery shops in Algeria. Works fully offline. French, Arabic (full right-to-left) and English.
 
