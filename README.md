@@ -17,9 +17,9 @@ The source code is private — this page shows what each app does and where to g
 | App | Type | Status |
 |---|---|---|
 | [Gym App](#%EF%B8%8F-gym-app) | Windows desktop | ⬇️ **Download available** |
-| [mi2o Gaming Center](#-mi2o-gaming-center) | Windows desktop | ⬇️ **Download available** |
+| [Checkpoint](#-checkpoint) | Windows desktop | ⬇️ **Download available** |
 | [Librairie App](#-librairie-app) | Windows desktop | ⬇️ **Download available** |
-| [Creche Manager](#-creche-manager) | Windows desktop | ⬇️ **Download available** |
+| [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
@@ -62,11 +62,13 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 ---
 
-### 🎮 mi2o Gaming Center
+### 🎮 Checkpoint
 
-Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, racing simulators, VR, arcade, baby-foot or any station the admin adds. French, Arabic and English.
+<img src="images/checkpoint-logo.png" width="96" alt="Checkpoint logo" />
 
-**[⬇️ Download mi2o Gaming Center for Windows](https://github.com/mi2odev/my-apps/releases/tag/gaming-v1.0.0)**
+*Formerly mi2o Gaming Center.* Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, racing simulators, VR, arcade, baby-foot or any station the admin adds. French, Arabic and English.
+
+**[⬇️ Download Checkpoint for Windows](https://github.com/mi2odev/my-apps/releases/tag/checkpoint-v1.1.0)**
 
 - **Ready in minutes** — pick stations and products from photos (Coca-Cola, Hamoud Boualem, Ifri, Izem, Rouiba, Mahboul…): one click and they are set up
 - **Timed sessions** — free time, fixed duration or budget, pauses, price by number of controllers, reservations
@@ -79,11 +81,11 @@ Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, 
 
 ---
 
-### 🧸 Creche Manager
+### 🧸 Ourson
 
-Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
+*Formerly Creche Manager.* Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
-**[⬇️ Download Creche Manager for Windows](https://github.com/mi2odev/my-apps/releases/tag/creche-v1.0.0)**
+**[⬇️ Download Ourson for Windows](https://github.com/mi2odev/my-apps/releases/tag/ourson-v1.1.0)**
 
 - **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
 - **Children & families** — enrolment, parents, groups
