@@ -282,11 +282,25 @@ Eight fully-designed portfolio directions in one app, with a live version switch
 
 **[🌐 Open the live site](https://mohamedmehdi-zitouni.netlify.app)**
 
+<p align="center">
+  <img src="screenshots/portfolio/1-home.jpg" width="32%" alt="Home" />
+  <img src="screenshots/portfolio/2-projects.jpg" width="32%" alt="Projects" />
+  <img src="screenshots/portfolio/3-skills.jpg" width="32%" alt="Tech stack" />
+</p>
+
 **Stack:** React · TypeScript · Vite · Tailwind CSS
 
 ### 🛰️ The Last Signal
 
-Interactive sci-fi story site with a canvas starfield and a 3D globe.
+Cyberpunk typing game: reconnect humanity one word at a time, with story missions, a global leaderboard and a canvas starfield.
+
+**[🌐 Open the live site](https://thelastsignal1.netlify.app)**
+
+<p align="center">
+  <img src="screenshots/last-signal/1-home.jpg" width="32%" alt="Home" />
+  <img src="screenshots/last-signal/2-play.jpg" width="32%" alt="Typing mission" />
+  <img src="screenshots/last-signal/3-missions.jpg" width="32%" alt="Story missions" />
+</p>
 
 **Stack:** React · Vite · Canvas
 
@@ -294,11 +308,27 @@ Interactive sci-fi story site with a canvas starfield and a 3D globe.
 
 Sail the Grand Line and find out which One Piece character you are: animated ocean scenes, a map of your journey and a shareable wanted-poster result.
 
+**[🌐 Open the live site](https://onepiecemi2o.netlify.app)**
+
+<p align="center">
+  <img src="screenshots/onepiece/1-home.jpg" width="32%" alt="Home" />
+  <img src="screenshots/onepiece/2-question.jpg" width="32%" alt="Question" />
+  <img src="screenshots/onepiece/3-result.jpg" width="32%" alt="Result" />
+</p>
+
 **Stack:** React · TypeScript · Tailwind CSS
 
 ### ⭐ JoJo Personality Quiz
 
 Find your Stand: animated manga effects, a radar chart of your traits and a shareable result card.
+
+**[🌐 Open the live site](https://jojomi2o.netlify.app)**
+
+<p align="center">
+  <img src="screenshots/jojo/1-home.jpg" width="32%" alt="Home" />
+  <img src="screenshots/jojo/2-question.jpg" width="32%" alt="Question" />
+  <img src="screenshots/jojo/3-result.jpg" width="32%" alt="Result" />
+</p>
 
 **Stack:** React · Vite · Tailwind CSS
 
@@ -306,11 +336,22 @@ Find your Stand: animated manga effects, a radar chart of your traits and a shar
 
 Multilingual hotel booking app (English, French, Arabic with RTL): dark mode, sign-in, hotel browsing, booking management and PDF reservations.
 
+<p align="center">
+  <img src="screenshots/hotel/1-hotels.jpg" width="32%" alt="Hotels" />
+  <img src="screenshots/hotel/2-details.jpg" width="32%" alt="Hotel page" />
+  <img src="screenshots/hotel/3-reservations.jpg" width="32%" alt="My reservations" />
+</p>
+
 **Stack:** React · Tailwind CSS
 
 ### 🎓 Student Management System
 
-Register students, manage specialities and rank each student's choices. Works without a backend.
+Register students with their semester averages and manage specialities and their places. Works without a backend.
+
+<p align="center">
+  <img src="screenshots/students/1-students.jpg" width="48%" alt="Students" />
+  <img src="screenshots/students/2-specialities.jpg" width="48%" alt="Specialities" />
+</p>
 
 **Stack:** React · Material UI · Tailwind CSS
 
