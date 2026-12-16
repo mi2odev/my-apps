@@ -46,6 +46,12 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 **[⬇️ Download Gym App for Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2)**
 
+<p align="center">
+  <a href="screenshots/gym/1-dashboard.png"><img src="screenshots/gym/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/gym/2-members.png"><img src="screenshots/gym/2-members.png" width="32%" alt="Members" /></a>
+  <a href="screenshots/gym/3-login.png"><img src="screenshots/gym/3-login.png" width="32%" alt="Sign-in" /></a>
+</p>
+
 <a href="https://mi2odev.github.io/my-apps/videos/gym-app-ad.mp4"><img src="videos/gym-app-ad.jpg" width="240" alt="Gym App ad" /></a><br>
 <sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/gym-app-ad.mp4">Watch the 42-second ad</a></sub>
 
@@ -70,6 +76,12 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 **[⬇️ Download Checkpoint for Windows](https://github.com/mi2odev/my-apps/releases/tag/checkpoint-v1.1.0)**
 
+<p align="center">
+  <a href="screenshots/checkpoint/1-dashboard.png"><img src="screenshots/checkpoint/1-dashboard.png" width="32%" alt="Stations dashboard" /></a>
+  <a href="screenshots/checkpoint/2-session.png"><img src="screenshots/checkpoint/2-session.png" width="32%" alt="Open session" /></a>
+  <a href="screenshots/checkpoint/3-products.png"><img src="screenshots/checkpoint/3-products.png" width="32%" alt="Products & stock" /></a>
+</p>
+
 - **Ready in minutes** — pick stations and products from photos (Coca-Cola, Hamoud Boualem, Ifri, Izem, Rouiba, Mahboul…): one click and they are set up
 - **Timed sessions** — free time, fixed duration or budget, pauses, price by number of controllers, reservations
 - **Counter sales (F2)** — stock, split payments, discounts, pay-later credit
@@ -88,6 +100,12 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 *Formerly Creche Manager.* Management app for a crèche (daycare / nursery): children, families, attendance, fees and staff. French, Arabic and English.
 
 **[⬇️ Download Ourson for Windows](https://github.com/mi2odev/my-apps/releases/tag/ourson-v1.1.0)**
+
+<p align="center">
+  <a href="screenshots/ourson/1-dashboard.png"><img src="screenshots/ourson/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/ourson/2-children.png"><img src="screenshots/ourson/2-children.png" width="32%" alt="Children" /></a>
+  <a href="screenshots/ourson/3-invoices.png"><img src="screenshots/ourson/3-invoices.png" width="32%" alt="Monthly invoices" /></a>
+</p>
 
 - **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
 - **Children & families** — enrolment, parents, groups
@@ -109,6 +127,12 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 **[⬇️ Download Alif for Windows](https://github.com/mi2odev/my-apps/releases/tag/alif-v1.1.0)**
 
+<p align="center">
+  <a href="screenshots/alif/1-dashboard.png"><img src="screenshots/alif/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/alif/2-checkout.png"><img src="screenshots/alif/2-checkout.png" width="32%" alt="Checkout" /></a>
+  <a href="screenshots/alif/3-reports.png"><img src="screenshots/alif/3-reports.png" width="32%" alt="Reports" /></a>
+</p>
+
 - **Fast checkout** — barcode scanner or webcam, 80/58 mm receipts, cash drawer, customer display, mixed payments, parked tickets
 - **Products & stock** — purchases, suppliers, inventory, labels
 - **Customers** — credit (« crédit »), loyalty, vouchers (avoirs), quotes, invoices, delivery notes, credit notes
@@ -128,6 +152,12 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 Software for public-writer and administrative-services offices: prepare official letters, requests and sworn statements in Arabic and French, and keep track of clients and income. Arabic interface.
 
 **[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.0)**
+
+<p align="center">
+  <a href="screenshots/wathaiq/1-home.png"><img src="screenshots/wathaiq/1-home.png" width="32%" alt="Home" /></a>
+  <a href="screenshots/wathaiq/2-editor.png"><img src="screenshots/wathaiq/2-editor.png" width="32%" alt="Document editor" /></a>
+  <a href="screenshots/wathaiq/3-templates.png"><img src="screenshots/wathaiq/3-templates.png" width="32%" alt="Templates" /></a>
+</p>
 
 <a href="https://mi2odev.github.io/my-apps/videos/wathaiq-ad.mp4"><img src="videos/wathaiq-ad.jpg" width="240" alt="Wathaiq ad" /></a><br>
 <sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/wathaiq-ad.mp4">Watch the 40-second ad</a></sub>
@@ -161,6 +191,12 @@ Desktop app for the owner of a private tutoring center (French interface, DZD cu
 ### 🚦 SIARA — Road-safety platform
 
 Helps drivers, police and administrators work from the same live picture of road danger.
+
+<p align="center">
+  <a href="screenshots/siara/1-dashboard.png"><img src="screenshots/siara/1-dashboard.png" width="32%" alt="Police dashboard" /></a>
+  <a href="screenshots/siara/2-report.png"><img src="screenshots/siara/2-report.png" width="32%" alt="Report an incident" /></a>
+  <a href="screenshots/siara/3-verify.png"><img src="screenshots/siara/3-verify.png" width="32%" alt="Check the report" /></a>
+</p>
 
 <a href="https://mi2odev.github.io/my-apps/videos/siara-ad.mp4"><img src="videos/siara-ad.jpg" width="480" alt="SIARA ad" /></a><br>
 <sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/siara-ad.mp4">Watch the 45-second ad</a></sub>
@@ -197,6 +233,15 @@ Local-first app that tracks your subscriptions and free trials and reminds you b
 Two-player bluffing card game. Play pass & play on one phone, or on two phones over Wi-Fi.
 
 **[⬇️ Download E-Card for Android](https://github.com/mi2odev/e-card-download)**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/e-card-download/main/screenshots/1-title.png" width="24%" alt="Title screen" />
+  <img src="https://raw.githubusercontent.com/mi2odev/e-card-download/main/screenshots/2-wager.png" width="24%" alt="Setting the wager" />
+  <img src="https://raw.githubusercontent.com/mi2odev/e-card-download/main/screenshots/3-hand.png" width="24%" alt="Choosing a card" />
+</p>
+
+<a href="https://mi2odev.github.io/e-card-download/videos/e-card-ad.mp4"><img src="https://raw.githubusercontent.com/mi2odev/e-card-download/main/videos/e-card-ad.jpg" width="200" alt="E-Card ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/e-card-download/videos/e-card-ad.mp4">Watch the 43-second ad</a></sub>
 
 **Stack:** React Native · Expo · TypeScript · Reanimated
 
