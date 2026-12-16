@@ -336,8 +336,6 @@ Find your Stand: animated manga effects, a radar chart of your traits and a shar
 
 Multilingual hotel booking app (English, French, Arabic with RTL): dark mode, sign-in, hotel browsing, booking management and PDF reservations.
 
-**[🌐 Open the live site](https://mi2odev.github.io/hotel-booking/)**
-
 <p align="center">
   <img src="screenshots/hotel/1-hotels.jpg" width="32%" alt="Hotels" />
   <img src="screenshots/hotel/2-details.jpg" width="32%" alt="Hotel page" />
@@ -349,8 +347,6 @@ Multilingual hotel booking app (English, French, Arabic with RTL): dark mode, si
 ### 🎓 Student Management System
 
 Register students with their semester averages and manage specialities and their places. Works without a backend.
-
-**[🌐 Open the live site](https://mi2odev.github.io/student-management/)**
 
 <p align="center">
   <img src="screenshots/students/1-students.jpg" width="48%" alt="Students" />
