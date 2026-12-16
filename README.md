@@ -27,6 +27,8 @@ The source code is private — this page shows what each app does and where to g
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
 | [E-Card](#-e-card) | Android game | ⬇️ **Download available** |
 | [Imposter](#%EF%B8%8F-imposter) | Android party game | ⬇️ **Download available** |
+| [Split](#-split) | Android | ⬇️ **Download available** |
+| [SalarySort](#-salarysort) | Android | ⬇️ **Download available** |
 | [Portfolio](#-portfolio) | Web | 🌐 Live |
 | [The Last Signal](#%EF%B8%8F-the-last-signal) | Web | 🌐 Live |
 | [One Piece Personality Test](#%E2%80%8D%EF%B8%8F-one-piece-personality-test) | Web | 🌐 Live |
@@ -289,6 +291,35 @@ Offline pass-the-phone party word game: one player is the imposter — can the o
 </p>
 
 **Stack:** React Native · Expo
+
+### 🧾 Split
+
+Offline tip and bill splitter: split evenly or by item, add tip, service charge and discount, then see who owes what. Works in Dinar, Dollar, Euro and more.
+
+**[⬇️ Download Split for Android](https://github.com/mi2odev/split-download)**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/split-download/main/screenshots/1-even-split.png" width="24%" alt="Even split" />
+  <img src="https://raw.githubusercontent.com/mi2odev/split-download/main/screenshots/2-summary.png" width="24%" alt="Summary" />
+  <img src="https://raw.githubusercontent.com/mi2odev/split-download/main/screenshots/3-settings.png" width="24%" alt="Settings" />
+</p>
+
+**Stack:** React Native · Expo
+
+### 💰 SalarySort
+
+Organize a monthly salary: split it into budgets, log expenses, track savings goals and always see what's left to spend. Everything stays on the phone.
+
+**[⬇️ Download SalarySort for Android](https://github.com/mi2odev/salarysort-download)**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/salarysort-download/main/screenshots/1-dashboard.png" width="24%" alt="Dashboard" />
+  <img src="https://raw.githubusercontent.com/mi2odev/salarysort-download/main/screenshots/2-budget.png" width="24%" alt="Budget" />
+  <img src="https://raw.githubusercontent.com/mi2odev/salarysort-download/main/screenshots/3-goals.png" width="24%" alt="Goals" />
+  <img src="https://raw.githubusercontent.com/mi2odev/salarysort-download/main/screenshots/4-insights.png" width="24%" alt="Insights" />
+</p>
+
+**Stack:** React · TypeScript · Tailwind · Expo (WebView)
 
 ---
 
