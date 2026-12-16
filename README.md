@@ -218,6 +218,12 @@ Weight-loss tracker: daily weigh-ins, habits, progress charts (trend line, loss 
 
 **[⬇️ Download Weighpoint for Android](https://github.com/mi2odev/weighpoint-download)**
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/weighpoint-download/main/screenshots/1-today.png" width="24%" alt="today" />
+  <img src="https://raw.githubusercontent.com/mi2odev/weighpoint-download/main/screenshots/2-progress.png" width="24%" alt="progress" />
+  <img src="https://raw.githubusercontent.com/mi2odev/weighpoint-download/main/screenshots/3-trends.png" width="24%" alt="trends" />
+</p>
+
 **Stack:** React Native · Expo · TypeScript
 
 ### 💳 Subscription Watch
@@ -225,6 +231,12 @@ Weight-loss tracker: daily weigh-ins, habits, progress charts (trend line, loss 
 Local-first app that tracks your subscriptions and free trials and reminds you before each charge — so you never pay for something you forgot.
 
 **[⬇️ Download Subscription Watch for Android](https://github.com/mi2odev/subscription-watch-download)**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/subscription-watch-download/main/screenshots/1-home.png" width="24%" alt="home" />
+  <img src="https://raw.githubusercontent.com/mi2odev/subscription-watch-download/main/screenshots/2-subscriptions.png" width="24%" alt="subscriptions" />
+  <img src="https://raw.githubusercontent.com/mi2odev/subscription-watch-download/main/screenshots/3-analytics.png" width="24%" alt="analytics" />
+</p>
 
 **Stack:** React Native · Expo · TypeScript
 
@@ -250,6 +262,12 @@ Two-player bluffing card game. Play pass & play on one phone, or on two phones o
 Offline pass-the-phone party word game: one player is the imposter — can the others find them? 3 to 10 players, in English, French and Arabic.
 
 **[⬇️ Download Imposter for Android](https://github.com/mi2odev/imposter-download)**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/1-home.png" width="24%" alt="home" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/2-setup.png" width="24%" alt="setup" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/3-role.png" width="24%" alt="role" />
+</p>
 
 **Stack:** React Native · Expo
 
