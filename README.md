@@ -42,9 +42,11 @@ Want a demo, a build for your business, or a custom version? [Contact me](#-cont
 
 ### 🏋️ Gym App
 
+<img src="images/gym-logo.png" width="96" alt="Gym App logo" />
+
 Offline gym management software for Windows 10/11. White-label: every screen and printed document shows the gym's own name and logo. French by default, plus Arabic (full right-to-left) and English, switchable without restarting.
 
-**[⬇️ Download Gym App for Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.2)**
+**[⬇️ Download Gym App for Windows](https://github.com/mi2odev/my-apps/releases/tag/gym-v1.1.3)**
 
 <p align="center">
   <a href="screenshots/gym/1-dashboard.png"><img src="screenshots/gym/1-dashboard.png" width="32%" alt="Dashboard" /></a>
@@ -149,9 +151,11 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 ### 📄 Wathaiq — تسيير الوثائق الإدارية
 
+<img src="images/wathaiq-logo.png" width="96" alt="Wathaiq logo" />
+
 Software for public-writer and administrative-services offices: prepare official letters, requests and sworn statements in Arabic and French, and keep track of clients and income. Arabic interface.
 
-**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.0)**
+**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.1)**
 
 <p align="center">
   <a href="screenshots/wathaiq/1-home.png"><img src="screenshots/wathaiq/1-home.png" width="32%" alt="Home" /></a>
