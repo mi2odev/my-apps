@@ -21,16 +21,16 @@ The source code is private — this page shows what each app does and where to g
 | [Alif](#-alif) | Windows desktop | ⬇️ **Download available** |
 | [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
-| [Centre de soutien](#-centre-de-soutien) | Windows desktop | Info only |
+| [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
 | [E-Card](#-e-card) | Android game | ⬇️ **Download available** |
 | [Imposter](#%EF%B8%8F-imposter) | Android party game | ⬇️ **Download available** |
 | [Portfolio](#-portfolio) | Web | 🌐 Live |
-| [The Last Signal](#%EF%B8%8F-the-last-signal) | Web | Info only |
-| [One Piece Personality Test](#%E2%80%8D%EF%B8%8F-one-piece-personality-test) | Web | Info only |
-| [JoJo Personality Quiz](#-jojo-personality-quiz) | Web | Info only |
+| [The Last Signal](#%EF%B8%8F-the-last-signal) | Web | 🌐 Live |
+| [One Piece Personality Test](#%E2%80%8D%EF%B8%8F-one-piece-personality-test) | Web | 🌐 Live |
+| [JoJo Personality Quiz](#-jojo-personality-quiz) | Web | 🌐 Live |
 | [Hotel Booking](#-hotel-booking) | Web | Info only |
 | [Student Management System](#-student-management-system) | Web | Info only |
 
@@ -176,13 +176,27 @@ Software for public-writer and administrative-services offices: prepare official
 
 ### 📚 Centre de soutien
 
-Desktop app for the owner of a private tutoring center (French interface, DZD currency).
+<img src="images/centre-de-soutien-logo.png" width="96" alt="Centre de soutien logo" />
 
-- Students, groups and teachers
-- Payments and follow-up
-- Runs locally on the school PC — no server, no cloud
+Desktop app for the owner of a private tutoring center: students, groups, teachers, timetable, attendance and payments. French interface, DZD currency.
 
-**Stack:** C# · .NET
+**[⬇️ Download Centre de soutien for Windows](https://github.com/mi2odev/my-apps/releases/tag/centre-de-soutien-v1.0.0)**
+
+<p align="center">
+  <a href="screenshots/centre-de-soutien/1-dashboard.png"><img src="screenshots/centre-de-soutien/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/centre-de-soutien/2-students.png"><img src="screenshots/centre-de-soutien/2-students.png" width="32%" alt="Students" /></a>
+  <a href="screenshots/centre-de-soutien/3-payments.png"><img src="screenshots/centre-de-soutien/3-payments.png" width="32%" alt="Payments" /></a>
+</p>
+
+- **Dashboard** — today's sessions, attendance, revenue, unpaid fees and a prioritized « À traiter » list, with 6-month charts
+- **Students, parents, teachers, groups and rooms** — a weekly timetable that refuses room or teacher conflicts
+- **Payments by packs of sessions**, numbered receipts that are cancelled (never deleted), cash journal and teacher pay
+- **Parent reminders** ready to send by WhatsApp or SMS, attendance with one key per student
+- **Excel import and export**, printable certificates and reports, Ctrl+K search
+- **Runs fully offline** on the center's PC, with an encrypted database and backups
+
+**Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
 
 ---
 
