@@ -264,9 +264,10 @@ Offline pass-the-phone party word game: one player is the imposter — can the o
 **[⬇️ Download Imposter for Android](https://github.com/mi2odev/imposter-download)**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/1-home.png" width="24%" alt="home" />
-  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/2-setup.png" width="24%" alt="setup" />
-  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/3-role.png" width="24%" alt="role" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/1-home.png" width="24%" alt="Home" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/2-secret-word.png" width="24%" alt="Secret word" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/3-imposter.png" width="24%" alt="Imposter card" />
+  <img src="https://raw.githubusercontent.com/mi2odev/imposter-download/main/screenshots/4-reveal.png" width="24%" alt="Round reveal" />
 </p>
 
 **Stack:** React Native · Expo
