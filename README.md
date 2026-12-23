@@ -22,6 +22,7 @@ The source code is private — this page shows what each app does and where to g
 | [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
+| [Volant](#-volant) | Windows desktop | 🔜 Installer coming soon |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
@@ -200,6 +201,38 @@ Desktop app for the owner of a private tutoring center: students, groups, teache
 - **Parent reminders** ready to send by WhatsApp or SMS, attendance with one key per student
 - **Excel import and export**, printable certificates and reports, Ctrl+K search
 - **Runs fully offline** on the center's PC, with an encrypted database and backups
+
+**Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
+
+---
+
+### 🚗 Volant
+
+<img src="images/volant-logo.png" width="96" alt="Volant logo" />
+
+Desktop app for a driving school (auto-école): students and their files, lesson planner, exam sessions, payments, instructors, vehicles and expenses. French, Arabic (right-to-left) and English, DZD currency.
+
+**🔜 Windows installer coming soon — [contact me](#-contact) for a demo.**
+
+<p align="center">
+  <a href="screenshots/volant/1-dashboard.png"><img src="screenshots/volant/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/volant/3-planning.png"><img src="screenshots/volant/3-planning.png" width="32%" alt="Lesson planner" /></a>
+  <a href="screenshots/volant/4-exams.png"><img src="screenshots/volant/4-exams.png" width="32%" alt="Filling an exam session" /></a>
+</p>
+<p align="center">
+  <a href="screenshots/volant/2-students.png"><img src="screenshots/volant/2-students.png" width="32%" alt="Students" /></a>
+  <a href="screenshots/volant/5-payments.png"><img src="screenshots/volant/5-payments.png" width="32%" alt="Payments and receipts" /></a>
+  <a href="screenshots/volant/7-reports.png"><img src="screenshots/volant/7-reports.png" width="32%" alt="Reports" /></a>
+</p>
+
+- **Dashboard** — students in training, today's lessons, exam candidates, pass rate, money collected and owed, and an « À traiter » list (late payments, expiring papers, oil changes)
+- **Students and their files** — enrolment per licence category, required documents with expiry dates, hours done and left, balance due, Excel import
+- **Lesson planner** — weekly view by instructor and vehicle that refuses double bookings, code classes, attendance
+- **Exam sessions** — « Remplir les places » picks the eligible students and says why the others can't sit (file incomplete, payment short), convocations and results
+- **Payments** — cash, CCP and BaridiMob, numbered receipts with the amount in words in French and Arabic, cash journal and reminders
+- **Vehicles and expenses** — insurance, contrôle technique and vignette due dates, mileage and oil changes, cost per vehicle, financial reports with charts
+- **Runs fully offline** on the school's PC, with an encrypted database, user roles and backups
 
 **Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
 **Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
