@@ -22,7 +22,7 @@ The source code is private — this page shows what each app does and where to g
 | [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
-| [Volant](#-volant) | Windows desktop | 🔜 Installer coming soon |
+| [Volant](#-volant) | Windows desktop | ⬇️ **Download available** |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
@@ -213,7 +213,7 @@ Desktop app for the owner of a private tutoring center: students, groups, teache
 
 Desktop app for a driving school (auto-école): students and their files, lesson planner, exam sessions, payments, instructors, vehicles and expenses. French, Arabic (right-to-left) and English, DZD currency.
 
-**🔜 Windows installer coming soon — [contact me](#-contact) for a demo.**
+**[⬇️ Download Volant for Windows](https://github.com/mi2odev/volant-download/releases/latest/download/VolantSetup.exe)** · [Details, guides and screenshots](https://github.com/mi2odev/volant-download)
 
 <p align="center">
   <a href="screenshots/volant/1-dashboard.png"><img src="screenshots/volant/1-dashboard.png" width="32%" alt="Dashboard" /></a>
@@ -225,6 +225,9 @@ Desktop app for a driving school (auto-école): students and their files, lesson
   <a href="screenshots/volant/5-payments.png"><img src="screenshots/volant/5-payments.png" width="32%" alt="Payments and receipts" /></a>
   <a href="screenshots/volant/7-reports.png"><img src="screenshots/volant/7-reports.png" width="32%" alt="Reports" /></a>
 </p>
+
+<a href="https://mi2odev.github.io/volant-download/video/volant.mp4"><img src="https://mi2odev.github.io/volant-download/video/cover.jpg" width="480" alt="Volant ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/volant-download/video/volant.mp4">Watch the 47-second ad</a></sub>
 
 - **Dashboard** — students in training, today's lessons, exam candidates, pass rate, money collected and owed, and an « À traiter » list (late payments, expiring papers, oil changes)
 - **Students and their files** — enrolment per licence category, required documents with expiry dates, hours done and left, balance due, Excel import
