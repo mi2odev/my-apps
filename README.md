@@ -226,7 +226,7 @@ Desktop app for a driving school (auto-école): students and their files, lesson
   <a href="screenshots/volant/7-reports.png"><img src="screenshots/volant/7-reports.png" width="32%" alt="Reports" /></a>
 </p>
 
-<a href="https://mi2odev.github.io/volant-download/video/volant.mp4"><img src="https://mi2odev.github.io/volant-download/video/cover.jpg" width="480" alt="Volant ad" /></a><br>
+<a href="https://mi2odev.github.io/volant-download/video/volant.mp4"><img src="https://mi2odev.github.io/volant-download/video/cover.jpg" width="240" alt="Volant ad" /></a><br>
 <sub>▶ <a href="https://mi2odev.github.io/volant-download/video/volant.mp4">Watch the 47-second ad</a></sub>
 
 - **Dashboard** — students in training, today's lessons, exam candidates, pass rate, money collected and owed, and an « À traiter » list (late payments, expiring papers, oil changes)
