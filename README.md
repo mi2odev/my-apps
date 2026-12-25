@@ -24,6 +24,7 @@ The source code is private — this page shows what each app does and where to g
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
 | [Volant](#-volant) | Windows desktop | ⬇️ **Download available** |
 | [Vitrine](#-vitrine) | Windows desktop | ⬇️ **Download available** |
+| [Biolis](#-biolis) | Windows desktop | ⬇️ **Download available** |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
@@ -273,6 +274,44 @@ Desktop app for clothing and shoe stores: till, stock by size and colour, labels
 - **Stock and suppliers** — several locations, transfers, stock counts with the scanner, low-stock alerts, supplier debts
 - **Reports** — 36 reports with print, PDF and Excel export
 - **Runs fully offline** on the shop's PC, with an encrypted database, user roles and daily backups
+
+**Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
+
+---
+
+### 🧪 Biolis
+
+<img src="images/biolis-logo.png" width="96" alt="Biolis logo" />
+
+Desktop app for private medical analysis laboratories: reception, tubes, results, validation, reports and billing. French, Arabic (right-to-left) and English, DZD currency.
+
+**[⬇️ Download Biolis for Windows](https://github.com/mi2odev/biolis-download/releases/latest/download/BiolisSetup.exe)** · [Details, guides and screenshots](https://github.com/mi2odev/biolis-download)
+
+<p align="center">
+  <a href="screenshots/biolis/1-dashboard.png"><img src="screenshots/biolis/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/biolis/2-reception.png"><img src="screenshots/biolis/2-reception.png" width="32%" alt="Reception" /></a>
+  <a href="screenshots/biolis/3-results.png"><img src="screenshots/biolis/3-results.png" width="32%" alt="Entering results" /></a>
+</p>
+<p align="center">
+  <a href="screenshots/biolis/4-validation.png"><img src="screenshots/biolis/4-validation.png" width="32%" alt="Validation by the biologist" /></a>
+  <a href="screenshots/biolis/5-quality-control.png"><img src="screenshots/biolis/5-quality-control.png" width="32%" alt="Quality control" /></a>
+  <a href="screenshots/biolis/6-arabic.png"><img src="screenshots/biolis/6-arabic.png" width="32%" alt="Arabic interface" /></a>
+</p>
+
+<a href="https://mi2odev.github.io/biolis-download/video/biolis.mp4"><img src="https://mi2odev.github.io/biolis-download/video/cover.jpg" width="240" alt="Biolis ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/biolis-download/video/biolis.mp4">Watch the 46-second ad</a></sub>
+
+- **Reception** — patient, doctor, agreement, tests and payment on one page; estimates, receipts, and a waiting-room screen that shows numbers, never names
+- **Sampling** — barcode labels, scan to receive, rejected tubes, home visits
+- **Results** — keyboard entry or import of an instrument file; abnormal and critical values stand out
+- **Validation** — technical, then by the biologist; every correction needs a reason and is recorded
+- **Reports** — Arabic, French or English, PDF, with a QR code to check them and trend charts
+- **Microbiology and quality control** — cultures and antibiograms, Westgard rules and Levey-Jennings charts
+- **Billing and stock** — agreements, partner invoices, cash, unpaid balances, reagents by batch with expiry alerts
+- **Runs fully offline** on the laboratory's PC, with an encrypted database, user roles, an activity journal and automatic backups
+
+The tests, reference values and prices supplied are examples: a biologist must check them before real use.
 
 **Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
 **Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
