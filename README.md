@@ -23,6 +23,7 @@ The source code is private — this page shows what each app does and where to g
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
 | [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
 | [Volant](#-volant) | Windows desktop | ⬇️ **Download available** |
+| [Vitrine](#-vitrine) | Windows desktop | ⬇️ **Download available** |
 | [SIARA](#-siara--road-safety-platform) | Web + mobile + API | Info only |
 | [Weighpoint](#%EF%B8%8F-weighpoint) | Android | ⬇️ **Download available** |
 | [Subscription Watch](#-subscription-watch) | Android | ⬇️ **Download available** |
@@ -236,6 +237,42 @@ Desktop app for a driving school (auto-école): students and their files, lesson
 - **Payments** — cash, CCP and BaridiMob, numbered receipts with the amount in words in French and Arabic, cash journal and reminders
 - **Vehicles and expenses** — insurance, contrôle technique and vignette due dates, mileage and oil changes, cost per vehicle, financial reports with charts
 - **Runs fully offline** on the school's PC, with an encrypted database, user roles and backups
+
+**Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
+**Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
+
+---
+
+### 👗 Vitrine
+
+<img src="images/vitrine-logo.png" width="96" alt="Vitrine logo" />
+
+Desktop app for clothing and shoe stores: till, stock by size and colour, labels, promotions, customers and online orders. French, Arabic (right-to-left) and English, DZD currency.
+
+**[⬇️ Download Vitrine for Windows](https://github.com/mi2odev/vitrine-download/releases/latest/download/VitrineSetup.exe)** · [Details, guide and screenshots](https://github.com/mi2odev/vitrine-download)
+
+<p align="center">
+  <a href="screenshots/vitrine/1-dashboard.png"><img src="screenshots/vitrine/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/vitrine/2-till.png"><img src="screenshots/vitrine/2-till.png" width="32%" alt="Till" /></a>
+  <a href="screenshots/vitrine/3-sizes-colours.png"><img src="screenshots/vitrine/3-sizes-colours.png" width="32%" alt="Sizes and colours of a product" /></a>
+</p>
+<p align="center">
+  <a href="screenshots/vitrine/4-online-orders.png"><img src="screenshots/vitrine/4-online-orders.png" width="32%" alt="Online orders" /></a>
+  <a href="screenshots/vitrine/5-promotions.png"><img src="screenshots/vitrine/5-promotions.png" width="32%" alt="Promotion calendar" /></a>
+  <a href="screenshots/vitrine/6-reports.png"><img src="screenshots/vitrine/6-reports.png" width="32%" alt="Reports" /></a>
+</p>
+
+<a href="https://mi2odev.github.io/vitrine-download/video/vitrine.mp4"><img src="https://mi2odev.github.io/vitrine-download/video/cover.jpg" width="240" alt="Vitrine ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/vitrine-download/video/vitrine.mp4">Watch the 41-second ad</a></sub>
+
+- **Till** — barcode scanner, held tickets, several payments on one ticket; the open ticket comes back after a power cut
+- **Products** — every size and colour in one table, barcodes, photos, label printing, Excel import
+- **Returns, exchanges and layaways** — refunds at the price really paid, credit notes, deposits and instalments
+- **Promotions** — percentage, buy 2 get 1, bundles, happy hour, with a calendar
+- **Online orders** — 69 wilayas, delivery company rates, parcels checked with the scanner, shipping labels, money still to receive
+- **Stock and suppliers** — several locations, transfers, stock counts with the scanner, low-stock alerts, supplier debts
+- **Reports** — 36 reports with print, PDF and Excel export
+- **Runs fully offline** on the shop's PC, with an encrypted database, user roles and daily backups
 
 **Stack:** C# · .NET 10 · WPF · MVVM · SQLite (encrypted) · Windows installer
 **Requirements:** Windows 10 or 11 (64-bit). Free 14-day trial with every feature; a license key unlocks the full version — contact me to get one.
