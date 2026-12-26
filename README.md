@@ -160,7 +160,7 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 Software for public-writer and administrative-services offices: prepare official letters, requests and sworn statements in Arabic and French, and keep track of clients and income. Arabic interface.
 
-**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.3.0)**
+**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.3.0)** · **[📱 Android app](https://github.com/mi2odev/wathaiq-mobile-download/releases/latest)**
 
 <p align="center">
   <a href="screenshots/wathaiq/1-home.png"><img src="screenshots/wathaiq/1-home.png" width="32%" alt="Home" /></a>
