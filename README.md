@@ -160,7 +160,7 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 Software for public-writer and administrative-services offices: prepare official letters, requests and sworn statements in Arabic and French, and keep track of clients and income. Arabic interface.
 
-**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.2.1)**
+**[⬇️ Download Wathaiq for Windows](https://github.com/mi2odev/my-apps/releases/tag/wathaiq-v2.3.0)**
 
 <p align="center">
   <a href="screenshots/wathaiq/1-home.png"><img src="screenshots/wathaiq/1-home.png" width="32%" alt="Home" /></a>
@@ -176,6 +176,7 @@ Software for public-writer and administrative-services offices: prepare official
 - **Clients** — each client's file with all their documents; duplicates detected and merged
 - **Income** counted for every service
 - **Two PCs, one office** — computers on the same Wi-Fi sync automatically, and keep working offline
+- **From your phone** — pair an Android phone with a QR code and work on the office Wi-Fi; the PC saves and prints
 - Backup and restore
 
 **Stack:** C# · .NET (Native AOT) · HTML/CSS/JS interface
