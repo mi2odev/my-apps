@@ -117,6 +117,9 @@ Offline gym management software for Windows 10/11. White-label: every screen and
   <a href="screenshots/ourson/3-invoices.png"><img src="screenshots/ourson/3-invoices.png" width="32%" alt="Monthly invoices" /></a>
 </p>
 
+<a href="https://mi2odev.github.io/my-apps/videos/ourson-ad.mp4"><img src="videos/ourson-ad.jpg" width="240" alt="Ourson ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/ourson-ad.mp4">Watch the 49-second ad</a></sub>
+
 - **Ready from day one** — a welcome wizard sets the crèche's name, logo, hours and fees; optional example data to try it
 - **Children & families** — enrolment, parents, groups
 - **Daily attendance** and a daily log, from the dashboard in one click
