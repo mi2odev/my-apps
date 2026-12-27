@@ -89,6 +89,9 @@ Offline gym management software for Windows 10/11. White-label: every screen and
   <a href="screenshots/checkpoint/3-products.png"><img src="screenshots/checkpoint/3-products.png" width="32%" alt="Products & stock" /></a>
 </p>
 
+<a href="https://mi2odev.github.io/my-apps/videos/checkpoint-ad.mp4"><img src="videos/checkpoint-ad.jpg" width="240" alt="Checkpoint ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/checkpoint-ad.mp4">Watch the 47-second ad</a> · PS5 photo: <a href="https://commons.wikimedia.org/wiki/File:PlayStation_5_and_DualSense_with_transparent_background.png">Soberian / Osh33m</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (edited)</sub>
+
 - **Ready in minutes** — pick stations and products from photos (Coca-Cola, Hamoud Boualem, Ifri, Izem, Rouiba, Mahboul…): one click and they are set up
 - **Timed sessions** — free time, fixed duration or budget, pauses, price by number of controllers, reservations
 - **Counter sales (F2)** — stock, split payments, discounts, pay-later credit
