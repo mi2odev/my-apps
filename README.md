@@ -146,6 +146,9 @@ Offline gym management software for Windows 10/11. White-label: every screen and
   <a href="screenshots/alif/3-reports.png"><img src="screenshots/alif/3-reports.png" width="32%" alt="Reports" /></a>
 </p>
 
+<a href="https://mi2odev.github.io/my-apps/videos/alif-ad.mp4"><img src="videos/alif-ad.jpg" width="240" alt="Alif ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/alif-ad.mp4">Watch the 48-second ad</a></sub>
+
 - **Fast checkout** — barcode scanner or webcam, 80/58 mm receipts, cash drawer, customer display, mixed payments, parked tickets
 - **Products & stock** — purchases, suppliers, inventory, labels
 - **Customers** — credit (« crédit »), loyalty, vouchers (avoirs), quotes, invoices, delivery notes, credit notes
