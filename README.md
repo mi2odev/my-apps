@@ -21,7 +21,7 @@ The source code is private — this page shows what each app does and where to g
 | [Alif](#-alif) | Windows desktop | ⬇️ **Download available** |
 | [Ourson](#-ourson) | Windows desktop | ⬇️ **Download available** |
 | [Wathaiq](#-wathaiq--تسيير-الوثائق-الإدارية) | Windows desktop | ⬇️ **Download available** |
-| [Centre de soutien](#-centre-de-soutien) | Windows desktop | ⬇️ **Download available** |
+| [Chouette](#-chouette) | Windows desktop | ⬇️ **Download available** |
 | [Volant](#-volant) | Windows desktop | ⬇️ **Download available** |
 | [Vitrine](#-vitrine) | Windows desktop | ⬇️ **Download available** |
 | [Biolis](#-biolis) | Windows desktop | ⬇️ **Download available** |
@@ -193,18 +193,18 @@ Software for public-writer and administrative-services offices: prepare official
 
 ---
 
-### 📚 Centre de soutien
+### 🦉 Chouette
 
-<img src="images/centre-de-soutien-logo.png" width="96" alt="Centre de soutien logo" />
+<img src="images/chouette-logo.png" width="96" alt="Chouette logo" />
 
-Desktop app for the owner of a private tutoring center: students, groups, teachers, timetable, attendance and payments. French interface, DZD currency.
+*Formerly Centre de soutien (version 1.0.0 still installs under that name).* Desktop app for the owner of a private tutoring center: students, groups, teachers, timetable, attendance and payments. French interface, DZD currency.
 
-**[⬇️ Download Centre de soutien for Windows](https://github.com/mi2odev/my-apps/releases/tag/centre-de-soutien-v1.0.0)**
+**[⬇️ Download Chouette for Windows](https://github.com/mi2odev/my-apps/releases/tag/centre-de-soutien-v1.0.0)**
 
 <p align="center">
-  <a href="screenshots/centre-de-soutien/1-dashboard.png"><img src="screenshots/centre-de-soutien/1-dashboard.png" width="32%" alt="Dashboard" /></a>
-  <a href="screenshots/centre-de-soutien/2-students.png"><img src="screenshots/centre-de-soutien/2-students.png" width="32%" alt="Students" /></a>
-  <a href="screenshots/centre-de-soutien/3-payments.png"><img src="screenshots/centre-de-soutien/3-payments.png" width="32%" alt="Payments" /></a>
+  <a href="screenshots/chouette/1-dashboard.png"><img src="screenshots/chouette/1-dashboard.png" width="32%" alt="Dashboard" /></a>
+  <a href="screenshots/chouette/2-attendance.png"><img src="screenshots/chouette/2-attendance.png" width="32%" alt="Attendance" /></a>
+  <a href="screenshots/chouette/3-payments.png"><img src="screenshots/chouette/3-payments.png" width="32%" alt="Payments" /></a>
 </p>
 
 - **Dashboard** — today's sessions, attendance, revenue, unpaid fees and a prioritized « À traiter » list, with 6-month charts
