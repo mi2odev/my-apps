@@ -81,7 +81,7 @@ Offline gym management software for Windows 10/11. White-label: every screen and
 
 *Formerly mi2o Gaming Center.* Management & point-of-sale app for a gaming café: PS5, PS4, Xbox, Switch, PCs, racing simulators, VR, arcade, baby-foot or any station the admin adds. French, Arabic and English.
 
-**[⬇️ Download Checkpoint for Windows](https://github.com/mi2odev/my-apps/releases/tag/checkpoint-v1.1.0)**
+**[⬇️ Download Checkpoint for Windows](https://github.com/mi2odev/checkpoint-download/releases/latest/download/CheckpointSetup.exe)** · **[📱 Android app](https://github.com/mi2odev/checkpoint-download/releases/latest/download/CheckpointMobile.apk)** · [Details, guide and screenshots](https://github.com/mi2odev/checkpoint-download)
 
 <p align="center">
   <a href="screenshots/checkpoint/1-dashboard.png"><img src="screenshots/checkpoint/1-dashboard.png" width="32%" alt="Stations dashboard" /></a>
