@@ -197,9 +197,9 @@ Software for public-writer and administrative-services offices: prepare official
 
 <img src="images/chouette-logo.png" width="96" alt="Chouette logo" />
 
-*Formerly Centre de soutien (version 1.0.0 still installs under that name).* Desktop app for the owner of a private tutoring center: students, groups, teachers, timetable, attendance and payments. French interface, DZD currency.
+*Formerly Centre de soutien.* Desktop app for the owner of a private tutoring center: students, groups, teachers, timetable, attendance and payments. French interface, DZD currency.
 
-**[⬇️ Download Chouette for Windows](https://github.com/mi2odev/my-apps/releases/tag/centre-de-soutien-v1.0.0)**
+**[⬇️ Download Chouette for Windows](https://github.com/mi2odev/my-apps/releases/tag/chouette-v1.1.0)**
 
 <p align="center">
   <a href="screenshots/chouette/1-dashboard.png"><img src="screenshots/chouette/1-dashboard.png" width="32%" alt="Dashboard" /></a>
