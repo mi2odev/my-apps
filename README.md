@@ -207,6 +207,9 @@ Software for public-writer and administrative-services offices: prepare official
   <a href="screenshots/chouette/3-payments.png"><img src="screenshots/chouette/3-payments.png" width="32%" alt="Payments" /></a>
 </p>
 
+<a href="https://mi2odev.github.io/my-apps/videos/chouette-ad.mp4"><img src="videos/chouette-ad.jpg" width="240" alt="Chouette ad" /></a><br>
+<sub>▶ <a href="https://mi2odev.github.io/my-apps/videos/chouette-ad.mp4">Watch the 49-second ad</a></sub>
+
 - **Dashboard** — today's sessions, attendance, revenue, unpaid fees and a prioritized « À traiter » list, with 6-month charts
 - **Students, parents, teachers, groups and rooms** — a weekly timetable that refuses room or teacher conflicts
 - **Payments by packs of sessions**, numbered receipts that are cancelled (never deleted), cash journal and teacher pay
